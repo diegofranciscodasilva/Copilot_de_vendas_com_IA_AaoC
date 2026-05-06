@@ -1,0 +1,1 @@
+# Copilot_de_vendas_com_IA_AaoC
